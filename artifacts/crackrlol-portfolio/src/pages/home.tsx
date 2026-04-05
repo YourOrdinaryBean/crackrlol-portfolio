@@ -65,7 +65,7 @@ export default function Home() {
           {...fade(0.2)}
           className="text-center text-sm text-muted-foreground leading-relaxed"
         >
-          I make videos and content surrounding Minecraft &amp; PvP, along with running two servers —{" "}
+          I make videos and content surrounding Minecraft &amp; PvP, along with running two servers -{" "}
           <span className="text-foreground font-medium">CrackrSMP</span>{" "}
           (public) and{" "}
           <span className="text-foreground font-medium">ArchiveSMP</span>{" "}

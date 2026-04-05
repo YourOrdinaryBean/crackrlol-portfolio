@@ -124,6 +124,19 @@ export default function Home() {
           <span>Discord: <span className="text-foreground font-medium">@ofccrackrlol</span></span>
         </motion.div>
 
+        {/* Credit */}
+        <motion.p {...fade(0.55)} className="text-xs text-muted-foreground/50">
+          Website made by{" "}
+          <a
+            href="https://beanco.dev"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-muted-foreground transition-colors"
+          >
+            Bean
+          </a>
+        </motion.p>
+
       </div>
     </div>
   );

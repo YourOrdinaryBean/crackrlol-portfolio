@@ -57,9 +57,7 @@ export default function Home() {
           >
             Crackrlol
           </h1>
-          <p className="mt-1 text-sm text-muted-foreground font-medium tracking-wide uppercase">
-            Minecraft PvP Content Creator
-          </p>
+          <p className="mt-1 text-sm text-muted-foreground font-medium tracking-wide uppercase">Minecraft Content Creator</p>
         </motion.div>
 
         {/* Description */}

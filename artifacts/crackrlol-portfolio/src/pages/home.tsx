@@ -31,7 +31,7 @@ const socials = [
   },
 ];
 
-const tags = ["Minecraft PvP", "Crystal PvP", "Sword PvP", "CrackrSMP", "ArchiveSMP"];
+const tags = ["Minecraft PvP", "Mace PvP", "Sword PvP", "CrackrSMP", "ArchiveSMP"];
 
 export default function Home() {
   return (

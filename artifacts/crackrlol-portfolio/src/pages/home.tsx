@@ -133,7 +133,7 @@ export default function Home() {
             rel="noopener noreferrer"
             className="hover:text-muted-foreground transition-colors"
           >
-            Bean
+            Bean 
           </a>
         </motion.p>
 
